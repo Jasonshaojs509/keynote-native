@@ -1,0 +1,28 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "notes": "先让观众看清这两个字，再点按一次。两个字向两侧移动后，新的文字会出现在中央。",
+      "transition": {"effect": "magic move", "duration": 1.25},
+      "add": [
+        {"kind":"text","text":"留","x":545,"y":246,"font":"PingFangSC-Semibold","size":400,"color":"#F6F4EA"},
+        {"kind":"text","text":"白","x":963,"y":246,"font":"PingFangSC-Semibold","size":400,"color":"#F6F4EA"},
+        {"kind":"text","text":"字 间","x":104,"y":74,"font":"PingFangSC-Medium","size":30,"color":"#CEFA73"},
+        {"kind":"text","text":"01   /   02","x":1660,"y":76,"font":"AvenirNext-Medium","size":28,"color":"#F6F4EA"},
+        {"kind":"text","text":"S  P  A  C  I  N  G","x":104,"y":955,"font":"AvenirNext-Medium","size":24,"color":"#989898"}
+      ]
+    },
+    {
+      "duplicate": 1,
+      "notes": "两个字的大小保持不变。字距拉开后，视线会落到中间的短句上。可以选中任意文字，修改字号或内容。",
+      "set": [
+        {"kind":"text","index":1,"expect":"留","x":95},
+        {"kind":"text","index":2,"expect":"白","x":1400},
+        {"kind":"text","index":4,"expect":"01   /   02","text":"02   /   02"}
+      ],
+      "add": [
+        {"kind":"text","text":"字与字之间，也有节奏。","x":671,"y":490,"font":"PingFangSC-Medium","size":52,"color":"#CEFA73"}
+      ]
+    }
+  ]
+}

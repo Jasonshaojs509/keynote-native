@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keynote 原生讲演"
+  short_description: "用 Mac 上的 Keynote 制作、改版、检查和导出可编辑讲演文稿"
+  default_prompt: "请用 $keynote-native 将我的大纲做成可编辑的 Keynote 文稿，并逐页检查排版。"
